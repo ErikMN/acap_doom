@@ -1,0 +1,7 @@
+[*.sh]
+indent_style = space
+indent_size = 2
+
+[hooks/pre-commit]
+indent_style = space
+indent_size = 2
