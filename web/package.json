@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
-    "@babel/preset-react": "^8.0.1",
+    "@babel/preset-react": "^8.1.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@typescript/native": "npm:typescript@^7.0.2",
